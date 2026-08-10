@@ -31,7 +31,7 @@
     "@types/webpack": "^4.4.21",
     "extract-comments": "^1.1.0",
     "find-pkg": "^2.0.0",
-    "lodash": "4.17.11",
+    "lodash": "4.18.1",
     "memory-fs": "0.4.1",
     "npm-package-arg": "^6.1.0",
     "pacote": "^9.4.0",
@@ -40,14 +40,14 @@
     "remark": "^10.0.1",
     "resolve": "1.8.1",
     "resolve-pkg": "^1.0.0",
-    "semver": "^5.6.0",
+    "semver": "^7.8.5",
     "ts-simple-ast": "20.0.0",
     "tslib": "1.9.0",
     "typescript": "3.2.2",
     "typescript-eslint-parser": "^21.0.2",
     "unionfs": "^3.0.2",
     "unist-util-select": "^2.0.0",
-    "uuid": "3.2.1",
+    "uuid": "14.0.0",
     "webpack": "^4.28.2"
   }
 }
